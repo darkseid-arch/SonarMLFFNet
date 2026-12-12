@@ -1,0 +1,108 @@
+{
+  "model": {
+    "num_classes": 8,
+    "widths": [
+      64,
+      128,
+      256,
+      384,
+      512
+    ],
+    "pyramid_channels": 128,
+    "ms_kernels": [
+      3,
+      5,
+      7,
+      9
+    ],
+    "ncam_kernel": 3,
+    "roi_dimension": 512,
+    "relation_heads": 8,
+    "relation_key_dimension": 64,
+    "pool_size": 7,
+    "min_size": 512,
+    "max_size": 768,
+    "train_sizes": [
+      448,
+      512,
+      576
+    ],
+    "anchor_sizes": [
+      32,
+      64,
+      128,
+      256,
+      256
+    ],
+    "anchor_ratios": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "rpn_pre_nms": 2000,
+    "rpn_train_proposals": 512,
+    "rpn_test_proposals": 256,
+    "rpn_batch_size": 256,
+    "roi_batch_size": 128,
+    "detections_per_image": 100,
+    "score_threshold": 0.001,
+    "nms_threshold": 0.5,
+    "focal_alpha": 0.25,
+    "focal_gamma": 2.0,
+    "localization_weight": 1.0
+  },
+  "data": {
+    "class_names": [
+      "cube",
+      "sphere",
+      "cylinder",
+      "human_body",
+      "tire",
+      "circle_cage",
+      "square_cage",
+      "metal_bucket"
+    ],
+    "train": {
+      "annotations": "../data/dl/train.json",
+      "images": "../data/dl/images"
+    },
+    "val": {
+      "annotations": "../data/dl/val.json",
+      "images": "../data/dl/images"
+    },
+    "test": {
+      "annotations": "../data/dl/test.json",
+      "images": "../data/dl/images"
+    },
+    "preprocessing": {
+      "equalize": true,
+      "gaussian_radius": 0
+    },
+    "augmentation": {
+      "horizontal_flip": 0.5,
+      "vertical_flip": 0.0,
+      "channel_shuffle": 0.0
+    }
+  },
+  "training": {
+    "phase": "heads",
+    "epochs": 10,
+    "batch_size": 2,
+    "workers": 0,
+    "lr": 0.0001,
+    "weight_decay": 0.005,
+    "decay_every": 30,
+    "decay_gamma": 0.1,
+    "precision": "fp32",
+    "seed": 42,
+    "clip_grad": 1.0,
+    "validation_every": 1,
+    "select_best": true,
+    "output": "../artifacts/dl_heads"
+  },
+  "validation": {
+    "batch_size": 1,
+    "confidence": 0.5,
+    "iou": 0.5
+  }
+}
