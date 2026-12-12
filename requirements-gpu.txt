@@ -1,0 +1,2 @@
+# Install the matching CUDA torch/torchvision pair first; see GPU.md.
+-r requirements.txt

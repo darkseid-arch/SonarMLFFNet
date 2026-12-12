@@ -1,0 +1,108 @@
+{
+  "status": "passed",
+  "scope": "help_and_dry_run_only",
+  "checks": [
+    {
+      "entry": "run.py",
+      "arguments": [
+        "--help"
+      ],
+      "status": "passed"
+    },
+    {
+      "entry": "run.py",
+      "arguments": [
+        "train",
+        "--help"
+      ],
+      "status": "passed"
+    },
+    {
+      "entry": "run.py",
+      "arguments": [
+        "evaluate",
+        "--help"
+      ],
+      "status": "passed"
+    },
+    {
+      "entry": "run.py",
+      "arguments": [
+        "predict",
+        "--help"
+      ],
+      "status": "passed"
+    },
+    {
+      "entry": "pretrain.py",
+      "arguments": [
+        "--help"
+      ],
+      "status": "passed"
+    },
+    {
+      "entry": "prepare_data.py",
+      "arguments": [
+        "--help"
+      ],
+      "status": "passed"
+    },
+    {
+      "entry": "demo.py",
+      "arguments": [
+        "--help"
+      ],
+      "status": "passed"
+    },
+    {
+      "entry": "tools/check_runtime.py",
+      "arguments": [
+        "--help"
+      ],
+      "status": "passed"
+    },
+    {
+      "entry": "tools/embed_prediction.py",
+      "arguments": [
+        "--help"
+      ],
+      "status": "passed"
+    },
+    {
+      "entry": "gpu.py",
+      "arguments": [
+        "doctor",
+        "--dry-run"
+      ],
+      "status": "passed"
+    },
+    {
+      "entry": "gpu.py",
+      "arguments": [
+        "train",
+        "--dry-run"
+      ],
+      "status": "passed"
+    },
+    {
+      "entry": "gpu.py",
+      "arguments": [
+        "validate",
+        "--dry-run"
+      ],
+      "status": "passed"
+    },
+    {
+      "entry": "gpu.py",
+      "arguments": [
+        "predict",
+        "--dry-run"
+      ],
+      "status": "passed"
+    }
+  ],
+  "framework_import_blocking_audit_hook": true,
+  "model_imported": false,
+  "model_executed": false,
+  "gpu_probed": false
+}

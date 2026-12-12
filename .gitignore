@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/
+artifacts/
+*.pt
+*.pth
+*.ckpt
+*.tmp
+.DS_Store
+Thumbs.db

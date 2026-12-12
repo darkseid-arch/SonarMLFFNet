@@ -1,0 +1,29 @@
+{
+  "project": "SonarMLFFNet",
+  "commands": {
+    "train": [
+      "run.py",
+      "train",
+      "--config",
+      "{root}/gpu_config.json"
+    ],
+    "validate": [
+      "run.py",
+      "evaluate",
+      "--checkpoint",
+      "{root}/artifacts/gpu/best.pt",
+      "--output",
+      "{root}/artifacts/gpu/validation.json"
+    ],
+    "predict": [
+      "run.py",
+      "predict",
+      "--checkpoint",
+      "{root}/artifacts/gpu/best.pt",
+      "--image",
+      "{root}/assets/real_imagery/qd_original_01.png",
+      "--output",
+      "{root}/artifacts/gpu/prediction"
+    ]
+  }
+}

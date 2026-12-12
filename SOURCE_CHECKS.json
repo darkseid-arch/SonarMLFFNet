@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "mode": "static_only",
+  "python_sources": 17,
+  "training_profiles": 7,
+  "local_markdown_links": 20,
+  "real_image_examples": 2,
+  "default_model_predictions": 0,
+  "checks": [
+    "Python AST",
+    "local imports",
+    "config/model and class/anchor/head invariants",
+    "train/val selection protocols",
+    "local links",
+    "GPU entry targets",
+    "embedded PNG hashes/dimensions",
+    "English text",
+    "dependency pins/license notice"
+  ],
+  "model_imported": false,
+  "model_executed": false,
+  "gpu_probed": false,
+  "runtime_checks": "supplied_not_executed"
+}

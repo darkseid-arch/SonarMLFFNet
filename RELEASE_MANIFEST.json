@@ -1,0 +1,266 @@
+{
+  "project": "SonarMLFFNet",
+  "model": "MLFFNet",
+  "prepared_date": "2026-12-12",
+  "paper_doi": "10.1109/TGRS.2022.3214748",
+  "implementation_basis": "Supplied article; completion choices in docs/IMPLEMENTATION.md",
+  "validation": "Static/interface/help/dry-run/image review only; no local model execution or GPU probe",
+  "manifest_excludes_itself": true,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 109,
+      "sha256": "0bb538463c2c6ccc48794b73157f3ba2d5d71eaa9077ffdaca0e9c8de3d11822"
+    },
+    {
+      "path": "API_CHECKS.json",
+      "bytes": 3523,
+      "sha256": "46cd25f39b144dadce0330d85a363cf58476b07ae812f7bc55dcad798e3578ce"
+    },
+    {
+      "path": "assets/demo_payload.json",
+      "bytes": 1423814,
+      "sha256": "b95411e2dbf40c90b75542aef3e453c7c1297554e9a273c296d203c145d0872a"
+    },
+    {
+      "path": "assets/demo_preview.png",
+      "bytes": 354448,
+      "sha256": "0cad19ca26deed04cfc4e2f09e863a7a1765a063c4e1835590a9a26b2ac32d67"
+    },
+    {
+      "path": "assets/real_imagery/dl_published_01.png",
+      "bytes": 229802,
+      "sha256": "018a55ffff471495d212681bba1b81a43583404fda4cad5f1e8f9d731453b86a"
+    },
+    {
+      "path": "assets/real_imagery/provenance.json",
+      "bytes": 1897,
+      "sha256": "cd415dfe2dd9d8fd2a6608136dd7085411b50b2a719c93625162a6c42a50fec8"
+    },
+    {
+      "path": "assets/real_imagery/qd_original_01.png",
+      "bytes": 837541,
+      "sha256": "b858d2b06f10588fd4c93bb30aa1de3925e98308cb1f4d66f1f5485bb82e9e2d"
+    },
+    {
+      "path": "assets/real_imagery/README.md",
+      "bytes": 1168,
+      "sha256": "b106c679624c7a84a32a4f5f490fe214ce09213261822739168862b257742923"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 935,
+      "sha256": "4f1e0113b6a9db3fd9c37805ff6d7e4111b164df064e523f7409c40f4ee26d16"
+    },
+    {
+      "path": "configs/dl_full.json",
+      "bytes": 2051,
+      "sha256": "4072db20ce90947312012a528f6103f60ee933ddf6943fd690ae69d36baebae3"
+    },
+    {
+      "path": "configs/dl_heads.json",
+      "bytes": 2120,
+      "sha256": "08a8d5da2ff5f394806b05ac8f11c656622f5242b8abf0ce34c02022737895a6"
+    },
+    {
+      "path": "configs/dl_holdout.json",
+      "bytes": 2126,
+      "sha256": "62a24b161912d23e58e3915ba220e824001026dc5a5ca662c2f123e7af139ffa"
+    },
+    {
+      "path": "configs/qd_full.json",
+      "bytes": 1916,
+      "sha256": "6415c4871941f494f759c39efdf83f4f063c36797f05b8cb18b30f84f494396c"
+    },
+    {
+      "path": "configs/qd_heads.json",
+      "bytes": 1985,
+      "sha256": "1eec4654960c094a49229b8ae13cb0aee8c1ac0921816b52b26500215a45bc79"
+    },
+    {
+      "path": "configs/qd_holdout.json",
+      "bytes": 1991,
+      "sha256": "b5016edb6ab9eeaf23eae8df1cb80c4683c248230688c0e02d1d76efce457566"
+    },
+    {
+      "path": "configs/README.md",
+      "bytes": 1653,
+      "sha256": "cc555a8fcb35eeb2a5df5b67624720e1884eae2bc38abf4264673dca0372ceeb"
+    },
+    {
+      "path": "demo.html",
+      "bytes": 1436368,
+      "sha256": "1edb2725697243ddabea61f949b8b83e1c070e4765e32d74da1e417e5464d1cf"
+    },
+    {
+      "path": "DEMO.md",
+      "bytes": 2266,
+      "sha256": "22dcfd79cc4b7d5bda4d6761b9d97d05a8c2fc565eb1646affe13f6b02456265"
+    },
+    {
+      "path": "demo.py",
+      "bytes": 1893,
+      "sha256": "eb621914a63a09b5c8b09342535fb70baf516d57483a6c8f59b21be1424624f0"
+    },
+    {
+      "path": "docs/DATASETS.md",
+      "bytes": 3739,
+      "sha256": "70995b26f48c1c22da88bb1244925bec3f5772cd3b5a47d1763ea07e04ef5006"
+    },
+    {
+      "path": "docs/IMPLEMENTATION.md",
+      "bytes": 9364,
+      "sha256": "d55a33a3d582902395ca1382fabc5eefd26bdc8d821938593dbf30e1d2c3cc6e"
+    },
+    {
+      "path": "ENTRY_CHECKS.json",
+      "bytes": 1934,
+      "sha256": "472b09f0ba8b7e4171f1cbab4936af3f9bdb63e235ad8b56533b7d07a828f19c"
+    },
+    {
+      "path": "GPU.md",
+      "bytes": 3010,
+      "sha256": "edb52deacd359e13aaeec2f22c34f3fb98776ca72141592559af0b78055caa2a"
+    },
+    {
+      "path": "gpu.py",
+      "bytes": 3930,
+      "sha256": "15d2c488e5d879dc63b8f8dcea36e31f54474b0a52a083cce72cc023ee75e00d"
+    },
+    {
+      "path": "gpu_config.json",
+      "bytes": 2112,
+      "sha256": "f4e144dfb85f0fc4ac787d39a0a8e6a4852f5546d55db42bd7d3e6d492f21d5a"
+    },
+    {
+      "path": "gpu_profile.json",
+      "bytes": 612,
+      "sha256": "eee3feedd8ecc600c9e9df754e653e4285b540622d53601781d1154e29e6352c"
+    },
+    {
+      "path": "gpu_runtime.py",
+      "bytes": 3335,
+      "sha256": "ac6d778c6bb547dbf52c5bff6495119a8d5f15d88861c77ced79a5323f15e2cf"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1091,
+      "sha256": "61c0e64410453d4aa3af5fb62bafe7ecfc0976a48ecc5928a9a032b7aabb6301"
+    },
+    {
+      "path": "mlffnet/__init__.py",
+      "bytes": 63,
+      "sha256": "083c49a38401fba1ec6c344df0bdde0def40a268fd3fff78f447c74e565b9680"
+    },
+    {
+      "path": "mlffnet/data.py",
+      "bytes": 6409,
+      "sha256": "7cf4b81be23334307247e671b3ee054a836284798f1d7354d1de656613de5d19"
+    },
+    {
+      "path": "mlffnet/detector.py",
+      "bytes": 11223,
+      "sha256": "6bdfcb548d07ebcbea25773dcdc343acf6d7e9c0793d37655967107ff7141bc0"
+    },
+    {
+      "path": "mlffnet/engine.py",
+      "bytes": 12275,
+      "sha256": "57b32282252999fa11a85399fabf3b7412a9d0e304d021f2400fbb846182f3ab"
+    },
+    {
+      "path": "mlffnet/inference.py",
+      "bytes": 1986,
+      "sha256": "15fe4192795451afbca7b4b02b1aec5c847742b38d98d8d5e36d8d1a95e2be08"
+    },
+    {
+      "path": "mlffnet/losses.py",
+      "bytes": 1104,
+      "sha256": "5fb91ba515d858ddb81d99175c0cebae8670bb452e53f913f45ce6fe32fe5851"
+    },
+    {
+      "path": "mlffnet/metrics.py",
+      "bytes": 5273,
+      "sha256": "ec5ecb46276c467e18f0d32f3b17482fcab9ce706c5ace1b4be6440f60527ba7"
+    },
+    {
+      "path": "mlffnet/modules.py",
+      "bytes": 9236,
+      "sha256": "3b3c7ceec2005d8f9e9a1e38e4af9c7e0519f7f5a64415aa9ebf7db751c08e79"
+    },
+    {
+      "path": "prepare_data.py",
+      "bytes": 7260,
+      "sha256": "55a77729b84b9559edb3c9323ac3c3c3b76efec10b5754689303303728eb7e2b"
+    },
+    {
+      "path": "pretrain.py",
+      "bytes": 6107,
+      "sha256": "cfd84c62c448443b3eab06314d41f092cd0b29d05fba7fd1b37618e517355c65"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9869,
+      "sha256": "c85f1efe0c82c9d5b05cffb5ec1d0ad9b7d5ccd0e4e9e1f35bd1e394294bd451"
+    },
+    {
+      "path": "requirements-gpu.txt",
+      "bytes": 90,
+      "sha256": "c03e81ccc77e806ab9ec676fc98a437214afa23f252100d1559cb44a1ea84558"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 82,
+      "sha256": "9b094dd08ee3e9be7b5fb4dbcb2218d52fd34d52786ac7d46aa97db966ab1d59"
+    },
+    {
+      "path": "run.py",
+      "bytes": 3737,
+      "sha256": "8e9b6710db9060259a99e260a61ef2a5318d1a52c6077fc73352ea90ce5bb308"
+    },
+    {
+      "path": "SOURCE_CHECKS.json",
+      "bytes": 625,
+      "sha256": "a3963bbfeb8c4d44932c9af928586f33171661590633a370c2bec0c11da96894"
+    },
+    {
+      "path": "third_party/torchvision_LICENSE",
+      "bytes": 1517,
+      "sha256": "6502f676851cfe25f8af75531dfb32375b7325b73c37e7b43741fa422893e71d"
+    },
+    {
+      "path": "THIRD_PARTY.md",
+      "bytes": 1554,
+      "sha256": "c62eee0d893ad8bdee932c434e7d26ab90712f05ee5a5113a8d6c5125728c3d5"
+    },
+    {
+      "path": "tools/check_runtime.py",
+      "bytes": 5071,
+      "sha256": "c9bd501bb97a09f2b62baf8fac9f402f8bb2b14d8a4422b268889cb0823b5321"
+    },
+    {
+      "path": "tools/check_source.py",
+      "bytes": 6818,
+      "sha256": "5de0220a6d184639fbbf73cc39c7a3c5b2a6eb835f3e0b7dee3491ebd07efe6a"
+    },
+    {
+      "path": "tools/embed_prediction.py",
+      "bytes": 1939,
+      "sha256": "e6aa3f490914e228dd2fcc73797dab5fbdd8bb21c0afa2b2925c758eb2406a54"
+    },
+    {
+      "path": "tools/README.md",
+      "bytes": 466,
+      "sha256": "1f1d62f5aecaaf001297a2b482afb79c262d23c2d5259e4cc72bb05b33c4d46d"
+    },
+    {
+      "path": "VALIDATION.md",
+      "bytes": 1828,
+      "sha256": "2f1bde2728fd5903e68e04f04fd4e397eafee716cb83eb3ba3be614294a33974"
+    },
+    {
+      "path": "VIEWER_CHECKS.json",
+      "bytes": 278,
+      "sha256": "d438478710e29e54df26273585f97c3c96e0d54f1e8a38579002d289014bbb61"
+    }
+  ]
+}

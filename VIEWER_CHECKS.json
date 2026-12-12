@@ -1,0 +1,9 @@
+{
+  "javascript_syntax": "passed_node_check",
+  "real_samples": 2,
+  "embedded_predictions": 0,
+  "crop_and_preview_visual_review": "passed",
+  "browser_interaction": "not_executed",
+  "imported_prediction_browser_exercise": "not_executed",
+  "model_executed": false
+}

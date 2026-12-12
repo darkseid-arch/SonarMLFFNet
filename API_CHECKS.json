@@ -1,0 +1,145 @@
+{
+  "mode": "source_ast_only",
+  "torchvision_version": "0.21.0",
+  "torch_version": "2.6.0",
+  "status": "inspected_signatures_present",
+  "installation_tested": false,
+  "model_executed": false,
+  "sources": [
+    {
+      "source": "rpn-v021.py",
+      "class": "RegionProposalNetwork",
+      "methods": {
+        "__init__": [
+          "self",
+          "anchor_generator",
+          "head",
+          "fg_iou_thresh",
+          "bg_iou_thresh",
+          "batch_size_per_image",
+          "positive_fraction",
+          "pre_nms_top_n",
+          "post_nms_top_n",
+          "nms_thresh",
+          "score_thresh"
+        ],
+        "assign_targets_to_anchors": [
+          "self",
+          "anchors",
+          "targets"
+        ],
+        "filter_proposals": [
+          "self",
+          "proposals",
+          "objectness",
+          "image_shapes",
+          "num_anchors_per_level"
+        ],
+        "forward": [
+          "self",
+          "images",
+          "features",
+          "targets"
+        ]
+      },
+      "sha256": "ee36ea3e92de9671826f9167fa6b945de645f444369e1139af668d02e47d5743"
+    },
+    {
+      "source": "roi-v021.py",
+      "class": "RoIHeads",
+      "methods": {
+        "__init__": [
+          "self",
+          "box_roi_pool",
+          "box_head",
+          "box_predictor",
+          "fg_iou_thresh",
+          "bg_iou_thresh",
+          "batch_size_per_image",
+          "positive_fraction",
+          "bbox_reg_weights",
+          "score_thresh",
+          "nms_thresh",
+          "detections_per_img",
+          "mask_roi_pool",
+          "mask_head",
+          "mask_predictor",
+          "keypoint_roi_pool",
+          "keypoint_head",
+          "keypoint_predictor"
+        ],
+        "select_training_samples": [
+          "self",
+          "proposals",
+          "targets"
+        ],
+        "postprocess_detections": [
+          "self",
+          "class_logits",
+          "box_regression",
+          "proposals",
+          "image_shapes"
+        ],
+        "forward": [
+          "self",
+          "features",
+          "proposals",
+          "image_shapes",
+          "targets"
+        ]
+      },
+      "sha256": "521f7de74c5950499e8f00f6a514612afa8d5746d8fc6d8e9bcc860b611d0c38"
+    },
+    {
+      "source": "generalized-v021.py",
+      "class": "GeneralizedRCNN",
+      "methods": {
+        "__init__": [
+          "self",
+          "backbone",
+          "rpn",
+          "roi_heads",
+          "transform"
+        ],
+        "forward": [
+          "self",
+          "images",
+          "targets"
+        ]
+      },
+      "sha256": "e3e0e9f15c7e4a30c3499ed3b19d75ae692f107df7e9a2ee48e944457890edfb"
+    },
+    {
+      "source": "faster-v021.py",
+      "class": "TwoMLPHead",
+      "methods": {
+        "__init__": [
+          "self",
+          "in_channels",
+          "representation_size"
+        ],
+        "forward": [
+          "self",
+          "x"
+        ]
+      },
+      "sha256": "f039de80b2999ebf10fb3af3193effa5e21cfe4fd1d6ad628c31f99f53f78101"
+    },
+    {
+      "source": "faster-v021.py",
+      "class": "FastRCNNPredictor",
+      "methods": {
+        "__init__": [
+          "self",
+          "in_channels",
+          "num_classes"
+        ],
+        "forward": [
+          "self",
+          "x"
+        ]
+      },
+      "sha256": "f039de80b2999ebf10fb3af3193effa5e21cfe4fd1d6ad628c31f99f53f78101"
+    }
+  ]
+}

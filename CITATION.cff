@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "Please cite the associated article when using this code."
+type: software
+title: "MLFFNet"
+version: 0.1.0
+authors:
+  - family-names: Wang
+    given-names: Zhen
+  - family-names: Guo
+    given-names: Jianxin
+  - family-names: Zeng
+    given-names: Leya
+  - family-names: Zhang
+    given-names: Chuanlei
+  - family-names: Wang
+    given-names: Buhong
+preferred-citation:
+  type: article
+  title: "MLFFNet: Multilevel Feature Fusion Network for Object Detection in Sonar Images"
+  authors:
+    - family-names: Wang
+      given-names: Zhen
+    - family-names: Guo
+      given-names: Jianxin
+    - family-names: Zeng
+      given-names: Leya
+    - family-names: Zhang
+      given-names: Chuanlei
+    - family-names: Wang
+      given-names: Buhong
+  journal: "IEEE Transactions on Geoscience and Remote Sensing"
+  volume: 60
+  number: "5119119"
+  start: 1
+  end: 19
+  year: 2022
+  doi: "10.1109/TGRS.2022.3214748"
