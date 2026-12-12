@@ -1,0 +1,61 @@
+{
+  "doi": "10.1109/TGRS.2022.3214748",
+  "pdf_sha256": "14667de532e4ffc3d4a041206746c836f6ff684ccb0e8003b25b9b11174e3aa5",
+  "coordinates": "left,top,right,bottom; right/bottom excluded",
+  "rights": "Publication excerpts retain IEEE/article and original-data rights; excluded from code MIT license.",
+  "samples": [
+    {
+      "id": "qd_original_01",
+      "name": "QD-Dataset / original Figure 15(a)",
+      "figure": 15,
+      "panel": "a",
+      "pdf_page": 13,
+      "crop": [
+        0,
+        0,
+        1180,
+        748
+      ],
+      "resize": null,
+      "caption": "Real QD sonar imagery from Figure 15(a), the original-image panel. No newly computed boxes or benchmark score.",
+      "path": "assets/real_imagery/qd_original_01.png",
+      "width": 1180,
+      "height": 748,
+      "sha256": "b858d2b06f10588fd4c93bb30aa1de3925e98308cb1f4d66f1f5485bb82e9e2d",
+      "source_image_dimensions": [
+        3652,
+        2653
+      ],
+      "prediction_available": false,
+      "raw_annotations_available": false
+    },
+    {
+      "id": "dl_published_01",
+      "name": "DL-Dataset / published Figure 10",
+      "figure": 10,
+      "panel": null,
+      "pdf_page": 9,
+      "crop": [
+        0,
+        0,
+        1122,
+        1126
+      ],
+      "resize": [
+        560,
+        562
+      ],
+      "caption": "Real DL sonar imagery from Figure 10. Red boxes were already burned into the publication image; they are not predictions from this code or recovered raw annotations.",
+      "path": "assets/real_imagery/dl_published_01.png",
+      "width": 560,
+      "height": 562,
+      "sha256": "018a55ffff471495d212681bba1b81a43583404fda4cad5f1e8f9d731453b86a",
+      "source_image_dimensions": [
+        1122,
+        1126
+      ],
+      "prediction_available": false,
+      "raw_annotations_available": false
+    }
+  ]
+}
