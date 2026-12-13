@@ -2,7 +2,7 @@
 
 PyTorch code accompanying **MLFFNet: Multilevel Feature Fusion Network for Object Detection in Sonar Images**.
 
-Zhen Wang, Jianxin Guo, Leya Zeng, Chuanlei Zhang and Buhong Wang. *IEEE Transactions on Geoscience and Remote Sensing*, volume 60, article 5119119, pp. 1-19, 2022. [Paper DOI](https://doi.org/10.1109/TGRS.2022.3214748).
+Zhen Wang, Jianxin Guo, Leya Zeng, Chuanlei Zhang and Buhong Wang. *IEEE Transactions on Geoscience and Remote Sensing*, volume 60, article 5119119, pp. 1-19, 2022.
 
 The detector includes **MS-Conv**, **ML-FEM**, **ML-FFM**, **N-CAM**, **MS-FPN** and **FA**, followed by classification, box regression and NMS. The package provides true multiscale RoI max pooling, geometry-aware proposal association, focal classification and decoded-box GIoU losses, COCO data loading, GPU training, epoch checkpoint resume, evaluation and original-size box export.
 
