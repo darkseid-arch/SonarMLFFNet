@@ -32,14 +32,6 @@ python gpu.py doctor
 
 Choose a wheel supported by your GPU and driver; CUDA 12.6 is an example, not a hardware compatibility guarantee. Torchvision's compiled RoI-pool and NMS operators are required. No custom CUDA extension or automatic pretrained-weight download is used. Installation and model execution were not performed during preparation. See [GPU.md](GPU.md).
 
-## Prepare authorized data
-
-The article reports:
-
-| Dataset | Foreground classes | Training / test |
-|---|---:|---:|
-| DL-Dataset | 8 | 4492 / 1123 |
-| QD-Dataset | 1 | 2548 / 637 |
 
 Preserve official train/test membership and image coordinates. The figure excerpts are not training data. Configure exact category names, image roots and COCO annotation paths. Empty images have no annotations and are retained as negatives.
 
